@@ -1,4 +1,4 @@
-# array30.emoji.dict.yaml
+# array30_emoji.dict.yaml
 # vim: set tabstop=16 noet:
 # encoding: utf-8
 #
@@ -25,7 +25,7 @@
 #   - #️⃣	因yaml語法問題無法編碼
 
 ---
-name: "array30.emoji"
+name: "array30_emoji"
 version: "1.1"
 sort: original
 ...
