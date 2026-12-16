@@ -1,12 +1,18 @@
 # 行列30
 
-配方： ℞ **array**
+配方：℞ **`array`**
 
 [Rime](https://rime.im) [行列30](http://www.array.com.tw/) 輸入方案
 
 ## 安裝
 
-[東風破](https://github.com/rime/plum) 安裝口令： `bash rime-install array`
+使用 [東風破 /plum/](https://github.com/rime/plum) 安裝：
+
+```sh
+rime install array --frontend auto
+```
+
+安裝後按需將方案加入方案列表並重新部署。更多用法，請參閱 [東風破](https://github.com/rime/plum)、[配方文檔](https://github.com/rime/home/wiki/Recipes)。更多配方見 [rime.im/recipes](https://rime.im/recipes/)。
 
 各平台參考安裝步驟請[點此](https://github.com/archerindigo/rime-array/wiki/%E5%AE%89%E8%A3%9D%E6%95%99%E5%AD%B8)。
 
